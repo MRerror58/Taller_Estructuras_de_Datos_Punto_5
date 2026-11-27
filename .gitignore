@@ -1,0 +1,8 @@
+# Ejecutables de las pruebas locales
+prueba1
+prueba1.exe
+prueba2
+prueba2.exe
+*.o
+*.out
+*.obj

@@ -1,0 +1,25 @@
+Compilador: g++ 13.2.0, C++17, -O2
+
+Problema 1: lista enlazada con ciclo
+------------------------------------
+OK     lista vacia
+OK     un solo nodo sin ciclo
+OK     tres nodos sin ciclo
+OK     el ultimo nodo vuelve a la cabeza
+OK     el ciclo empieza en el nodo del medio
+OK     un nodo que se apunta a si mismo
+
+Todas las pruebas del problema 1 pasaron.
+
+Problema 2: rectangulo mas grande
+---------------------------------
+OK     ejemplo de HackerRank
+OK     histograma con dos torres
+OK     caso con un edificio bajo en el centro
+OK     alturas decrecientes
+OK     alturas iguales
+OK     un solo edificio
+OK     sin edificios
+OK     area grande que requiere long de 64 bits
+
+Todas las pruebas del problema 2 pasaron.
